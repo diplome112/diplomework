@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Пекарня "Хлеб & Душа"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🥖 Хлеб & Душа</div>
+        <div class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="price.html">Прайс-лист</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="cabinet.html" id="cabinetLink">Личный кабинет</a>
+            <a href="admin.html" id="adminLink" style="display: none;">Админ панель</a>
+        </div>
+        <div class="user-status" id="userStatusBlock">
+            <span id="userGreeting">Гость</span>
+            <button id="loginBtn">Вход</button>
+            <button id="logoutBtn" style="display: none;">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="accessDenied" class="access-denied" style="display: none;">
+            <h2>🔒 Доступ ограничен</h2>
+            <p>Для доступа к личному кабинету необходимо войти в систему.</p>
+            <button id="redirectLoginBtn">Войти</button>
+        </div>
+        
+        <div id="cabinetContent" style="display: none;">
+            <div class="page-header">
+                <h2>👤 Личный кабинет</h2>
+            </div>
+            
+            <div id="userInfo" class="user-card"></div>
+            
+            <h3>📦 Мои заказы</h3>
+            <div id="ordersList"></div>
+            
+            <div class="cart-section">
+                <h3>🛒 Корзина</h3>
+                <div id="cartItems"></div>
+                <div class="cart-total" id="cartTotalDisplay"></div>
+                <div class="cart-actions">
+                    <button id="clearCartBtn" class="btn-secondary">Очистить корзину</button>
+                    <button id="placeOrderBtn" class="btn-primary">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>🥐 Домашняя пекарня "Хлеб & Душа" — вкус, который согревает сердце</p>
+        <p>© 2026 Все права защищены</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

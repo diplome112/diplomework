@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Пекарня "Хлеб & Душа"</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Стили для карточек преимуществ с фото */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 28px;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .feature-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 3px solid #c17b3a;
+        }
+        
+        .feature h3 {
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+            color: #4a2a1e;
+        }
+        
+        .feature p {
+            font-size: 0.9rem;
+            color: #6b4f38;
+            line-height: 1.4;
+        }
+        
+        @media (max-width: 768px) {
+            .feature-image {
+                width: 60px;
+                height: 60px;
+            }
+            .feature {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"> Хлеб & Душа</div>
+        <div class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="price.html">Прайс-лист</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="cabinet.html" id="cabinetLink" style="display: none;">Личный кабинет</a>
+            <a href="admin.html" id="adminLink" style="display: none;">Админ панель</a>
+        </div>
+        <div class="user-status" id="userStatusBlock">
+            <span id="userGreeting">Гость</span>
+            <button id="loginBtn">Вход</button>
+            <button id="logoutBtn" style="display: none;">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <h1> Домашняя пекарня "Хлеб & Душа"</h1>
+            <p>Выпечка с любовью по традиционным рецептам | 24 вида свежей выпечки</p>
+            <p>Ежедневно с 8:00 до 21:00 | Свежая выпечка каждые 2 часа</p>
+        </div>
+        
+        <div class="stats-bar">
+            <div class="stat"><div class="stat-number">24</div><div>вида выпечки</div></div>
+            <div class="stat"><div class="stat-number">6</div><div>категорий</div></div>
+            <div class="stat"><div class="stat-number">2500+</div><div>довольных клиентов</div></div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <img class="feature-image" src="https://s.rbk.ru/v1_companies_s3/media/trademarks/8acbfa23-2bb3-472c-ba17-d9dbd5c1f85c.jpg" alt="Натуральные ингредиенты" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect fill=\'%23f5e6d3\' width=\'100\' height=\'100\'/%3E%3Ctext x=\'50\' y=\'55\' text-anchor=\'middle\' fill=\'%23b45f2b\' font-size=\'40\'%3E🌾%3C/text%3E%3C/svg%3E'">
+                <h3>Натуральные ингредиенты</h3>
+                <p>Только отборная мука, сливочное масло 82%</p>
+            </div>
+            <div class="feature">
+                <img class="feature-image" src="https://i.pinimg.com/736x/ad/db/91/addb910aae2d03cf2657d5759c98f251.jpg" alt="Ручная работа" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect fill=\'%23f5e6d3\' width=\'100\' height=\'100\'/%3E%3Ctext x=\'50\' y=\'55\' text-anchor=\'middle\' fill=\'%23b45f2b\' font-size=\'40\'%3E👨‍🍳%3C/text%3E%3C/svg%3E'">
+                <h3>Ручная работа</h3>
+                <p>Каждое изделие формуется с душой</p>
+            </div>
+            <div class="feature">
+                <img class="feature-image" src="https://xn--80aj2abrnat.xn--p1ai/upload/medialibrary/e07/kisspng-allmark-door-company-business-logo-5b237ebc9e7955.8635451015290528606491.jpg" alt="Доставка" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect fill=\'%23f5e6d3\' width=\'100\' height=\'100\'/%3E%3Ctext x=\'50\' y=\'55\' text-anchor=\'middle\' fill=\'%23b45f2b\' font-size=\'40\'%3E🚚%3C/text%3E%3C/svg%3E'">
+                <h3>Доставка</h3>
+                <p>Бесплатно от 1500₽ в пределах МКАД</p>
+            </div>
+            <div class="feature">
+                <img class="feature-image" src="https://d9ae6ad5-3627-4bf2-85a7-22bbd5549e94.selcdn.net/uploads/picture/picture/995064/large_000000000000814565_ST20241018-19571-18zqant.jpg" alt="Подарочные наборы" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect fill=\'%23f5e6d3\' width=\'100\' height=\'100\'/%3E%3Ctext x=\'50\' y=\'55\' text-anchor=\'middle\' fill=\'%23b45f2b\' font-size=\'40\'%3E🎁%3C/text%3E%3C/svg%3E'">
+                <h3>Подарочные наборы</h3>
+                <p>Идеальный подарок к празднику</p>
+            </div>
+        </div>
+
+        <div class="special-offer">
+            <h3> Специальное предложение!</h3>
+            <p>При заказе от 2000₽ — круассан в подарок + фирменная открытка</p>
+        </div>
+
+        <h2> Наши хиты продаж</h2>
+        <div class="goods-grid" id="productsGrid"></div>
+        
+        <div class="info-banner">
+            <strong> Более 2500 довольных клиентов </strong><br>
+            Присоединяйтесь к нашей хлебной семье!
+        </div>
+    </div>
+
+    <footer>
+        <p>Домашняя пекарня "Хлеб & Душа" — вкус, который согревает сердце</p>
+        <p>© 2026 Все права защищены | 24 вида свежей выпечки каждый день</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

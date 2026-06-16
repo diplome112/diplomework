@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ панель - Пекарня "Хлеб & Душа"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🥖 Хлеб & Душа</div>
+        <div class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="price.html">Прайс-лист</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="cabinet.html" id="cabinetLink">Личный кабинет</a>
+            <a href="admin.html" id="adminLink">Админ панель</a>
+        </div>
+        <div class="user-status" id="userStatusBlock">
+            <span id="userGreeting">Гость</span>
+            <button id="loginBtn">Вход</button>
+            <button id="logoutBtn" style="display: none;">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="adminAccessDenied" class="access-denied" style="display: none;">
+            <h2>🔒 Доступ запрещен</h2>
+            <p>Только администраторы имеют доступ к этой странице.</p>
+            <button id="adminRedirectLoginBtn">Войти как администратор</button>
+        </div>
+        
+        <div id="adminContent" style="display: none;">
+            <div class="page-header">
+                <h2>⚙️ Панель администратора</h2>
+                <p>Управление сайтом: товары, заказы, отзывы, пользователи</p>
+            </div>
+            
+            <div class="admin-tabs">
+                <button class="tab-btn active" data-tab="products">📦 Товары</button>
+                <button class="tab-btn" data-tab="orders">📋 Заказы</button>
+                <button class="tab-btn" data-tab="reviews">💬 Отзывы</button>
+                <button class="tab-btn" data-tab="users">👥 Пользователи</button>
+            </div>
+            
+            <div id="productsTab" class="tab-content active">
+                <div class="admin-section">
+                    <button id="addProductBtn" class="btn-primary">➕ Добавить товар</button>
+                    <div id="adminProductsList"></div>
+                </div>
+            </div>
+            
+            <div id="ordersTab" class="tab-content">
+                <div class="admin-section">
+                    <div id="adminOrdersList"></div>
+                </div>
+            </div>
+            
+            <div id="reviewsTab" class="tab-content">
+                <div class="admin-section">
+                    <div id="adminReviewsList"></div>
+                </div>
+            </div>
+            
+            <div id="usersTab" class="tab-content">
+                <div class="admin-section">
+                    <div id="adminUsersList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>🥐 Домашняя пекарня "Хлеб & Душа" — вкус, который согревает сердце</p>
+        <p>© 2026 Все права защищены</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
